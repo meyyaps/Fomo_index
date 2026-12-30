@@ -1,0 +1,13 @@
+FOMO Change Category,Horizon,FOMO Occurrences,Evaluable,Price Move UP,Price Move DOWN,Price Unchanged,UP Rate %,Avg Price Move UP %,Avg Price Move DOWN %
+Strong Increase (+20 or more),1 trading day(s),904,901,465,424,12,52.31,1.24,-1.6
+Strong Increase (+20 or more),5 trading day(s),904,824,448,368,8,54.9,3.13,-3.13
+Moderate Increase (+5 to <20),1 trading day(s),9588,9582,5035,4389,158,53.43,1.38,-1.32
+Moderate Increase (+5 to <20),5 trading day(s),9588,9480,5219,4206,55,55.37,3.23,-2.94
+Small Increase (>0 to <5),1 trading day(s),13296,13291,7022,6049,220,53.72,1.3,-1.3
+Small Increase (>0 to <5),5 trading day(s),13296,13251,7352,5803,96,55.89,3.14,-3.01
+Small Decrease (>-5 to <0),1 trading day(s),13524,13503,7080,6194,229,53.34,1.29,-1.29
+Small Decrease (>-5 to <0),5 trading day(s),13524,13466,7188,6170,108,53.81,3.06,-3.01
+Moderate Decrease (>-20 to -5),1 trading day(s),9901,9844,4974,4687,183,51.49,1.32,-1.33
+Moderate Decrease (>-20 to -5),5 trading day(s),9901,9796,5291,4443,62,54.36,3.21,-3.03
+Strong Decrease (-20 or less),1 trading day(s),861,855,487,350,18,58.18,1.23,-1.34
+Strong Decrease (-20 or less),5 trading day(s),861,767,406,355,6,53.35,3.33,-3.16
