@@ -1,0 +1,9 @@
+cmd
+
+python --version
+python -m pip install -r requirements.txt
+
+cd C:\Users\meyya\OneDrive - UWE Bristol\final_project\FOMO Pipeline\fomo_refactored
+
+python main.py
+python -m streamlit run dashboard.py
